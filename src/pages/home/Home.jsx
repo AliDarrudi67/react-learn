@@ -1,11 +1,9 @@
-export default function Home() {
+export default function Home({course}) {
   return (
     <div>
-      <h1>index page</h1>
+      <h1>{course?.title}</h1>
       <p>
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rem vero
-        aliquid omnis quia officia quae quisquam dolorum libero a. Dolorum
-        mollitia magnam iure porro quis dolore debitis rem dolorem corrupti.
+        {course?.desc}
       </p>
     </div>
   );
